@@ -199,7 +199,7 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser.
   - Provided ongoing domain guidance on enterprise engineering review workflows.
 
 - **Antigravity AI Assistant**:
-  - Implemented the full-stack Next.js 14 App Router codebase, typed API route handlers, and SQLite/JSON persistence layer.
+  - Implemented the full-stack Next.js 14 App Router codebase, typed API route handlers, and JSON persistence layer (`data/database.json`).
   - Developed the speaker attribution regex engine and the dual-mode extraction pipeline (Gemini + Deterministic fallback).
   - Built the multi-factor execution scoring engine and the Conflict Radar semantic matcher.
   - Hardened enterprise security: implemented untrusted transcript framing, content-bound approval invalidation, and Windows file-lock synchronization.
